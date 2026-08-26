@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — TIAGHO44</title>
+  <meta name="description" content="Contactez TIAGHO44 à Nsimeyong, Yaoundé : WhatsApp, email ou visitez-nous près de la chapelle Nsimeyong." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===================== EN-TÊTE ===================== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <img src="images/logo/logo.png" alt="Logo TIAGHO44" />
+        <span>
+          <span class="brand-name">TIAGHO44</span>
+          <span class="brand-tagline">Informatique &amp; Infographie</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="apropos.html">À propos</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===================== EN-TÊTE DE PAGE ===================== -->
+  <section class="hero" style="padding-bottom: 30px;">
+    <div class="container">
+      <span class="eyebrow">Parlons-en</span>
+      <h1>Une question, un projet ? Contactez-nous.</h1>
+      <p style="max-width: 640px;">Le plus rapide reste WhatsApp, mais vous pouvez aussi nous écrire par email ou venir directement à Nsimeyong.</p>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="section-alt">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Colonne infos -->
+        <div>
+          <ul class="contact-list">
+            <li>
+              <span class="icon">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.5 8.5 0 01-12.4 7.55L3 20l1.05-5.4A8.5 8.5 0 1121 11.5z"/><path d="M8.5 10.5c.3 2 2 3.7 4 4"/></svg>
+              </span>
+              <div>
+                <span class="label">WhatsApp</span>
+                <a href="https://wa.me/237659838063" target="_blank" rel="noopener">+237 659 838 063</a>
+              </div>
+            </li>
+
+            <li>
+              <span class="icon">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              </span>
+              <div>
+                <span class="label">Email</span>
+                <a href="mailto:tiaghor44@gmail.com">tiaghor44@gmail.com</a>
+              </div>
+            </li>
+
+            <li>
+              <span class="icon">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              </span>
+              <div>
+  <span class="label">Localisation</span>
+  <a href="https://maps.app.goo.gl/NiF8429DLD2AYtBt6" target="_blank" rel="noopener">Chapelle Nsimeyong, descente vers TAM-TAM — Yaoundé</a>
+</div>
+            </li>
+          </ul>
+
+          <!-- Aperçu Google Maps -->
+          <div class="map-embed">
+  <iframe
+    src="https://www.google.com/maps?q=3.8353959,11.4929451&hl=fr&z=17&output=embed"
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade"
+    title="Localisation TIAGHO44 - Chapelle Nsimeyong">
+  </iframe>
+</div>
+</div>
+
+        <!-- Colonne formulaire -->
+        <form action="mailto:tiaghor44@gmail.com" method="post" enctype="text/plain">
+          <div class="field">
+            <label for="nom">Nom complet</label>
+            <input type="text" id="nom" name="nom" required />
+          </div>
+          <div class="field">
+            <label for="email">Votre email</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+          <div class="field">
+            <label for="sujet">Service souhaité</label>
+            <input type="text" id="sujet" name="sujet" placeholder="Ex : logo, flyer, dépannage..." />
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Envoyer le message</button>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PIED DE PAGE ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <span class="brand-name" style="color:var(--paper);">TIAGHO44</span>
+          <p style="margin-top:10px; max-width:280px;">Informatique, infographie et secrétariat professionnel à Nsimeyong, Yaoundé.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="apropos.html">À propos</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="https://wa.me/237659838063" target="_blank" rel="noopener">+237 659 838 063</a></li>
+            <li><a href="mailto:tiaghor44@gmail.com">tiaghor44@gmail.com</a></li>
+            <li><span>Nsimeyong, Yaoundé</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> TIAGHO44. Tous droits réservés.</span>
+        <span>Nsimeyong, Yaoundé — Cameroun</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

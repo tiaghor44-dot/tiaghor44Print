@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galerie — TIAGHO44</title>
+  <meta name="description" content="Découvrez nos réalisations : logos, flyers, cartes de visite, affiches et retouches photo signés TIAGHO44." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===================== EN-TÊTE ===================== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <img src="images/logo/logo.png" alt="Logo TIAGHO44" />
+        <span>
+          <span class="brand-name">TIAGHO44</span>
+          <span class="brand-tagline">Informatique &amp; Infographie</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="apropos.html">À propos</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="galerie.html" aria-current="page">Galerie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===================== EN-TÊTE DE PAGE ===================== -->
+  <section class="hero" style="padding-bottom: 30px;">
+    <div class="container">
+      <span class="eyebrow">Nos réalisations</span>
+      <h1>Un aperçu de notre travail.</h1>
+      <p style="max-width: 640px;">Logos, flyers, cartes de visite, affiches, faire-part et retouches photo : découvrez quelques exemples de projets réalisés pour nos clients. Clique sur une image pour l'agrandir.</p>
+    </div>
+  </section>
+
+  <!-- ===================== GRILLE GALERIE ===================== -->
+  <section class="section-alt">
+    <div class="container">
+      <div class="gallery-grid">
+
+        <div class="gallery-item">
+          <img src="images/galerie/photo1.jpg" alt="Réalisation TIAGHO44 - carte de visite" />
+          <span class="cat">Carte de visite</span>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/galerie/photo2.jpg" alt="Réalisation TIAGHO44 - flyer" />
+          <span class="cat">Flyer</span>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/galerie/photo3.jpg" alt="Réalisation TIAGHO44 - logo" />
+          <span class="cat">Logo</span>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/galerie/photo4.jpg" alt="Réalisation TIAGHO44 - affiche" />
+          <span class="cat">Affiche</span>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/galerie/photo5.jpg" alt="Réalisation TIAGHO44 - faire-part" />
+          <span class="cat">Faire-part</span>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/galerie/photo6.jpg" alt="Réalisation TIAGHO44 - retouche photo" />
+          <span class="cat">Retouche photo</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA ===================== -->
+  <section>
+    <div class="container">
+      <div class="cta-band crop">
+        <div>
+          <h2>Votre projet mérite le même soin.</h2>
+          <p style="margin:8px 0 0; color:var(--paper-soft);">Parlons-en dès maintenant.</p>
+        </div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <a class="btn btn-whatsapp" href="https://wa.me/237659838063" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn btn-outline" style="color:var(--paper); border-color:var(--paper);" href="contact.html">Nous contacter</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PIED DE PAGE ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <span class="brand-name" style="color:var(--paper);">TIAGHO44</span>
+          <p style="margin-top:10px; max-width:280px;">Informatique, infographie et secrétariat professionnel à Nsimeyong, Yaoundé.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="apropos.html">À propos</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="https://wa.me/237659838063" target="_blank" rel="noopener">+237 659 838 063</a></li>
+            <li><a href="mailto:tiaghor44@gmail.com">tiaghor44@gmail.com</a></li>
+            <li><span>Nsimeyong, Yaoundé</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> TIAGHO44. Tous droits réservés.</span>
+        <span>Nsimeyong, Yaoundé — Cameroun</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== LIGHTBOX (agrandissement photo) ===================== -->
+  <div class="lightbox">
+    <button class="lightbox-close" aria-label="Fermer">&times;</button>
+    <img src="" alt="" />
+  </div>
+
+  <script src="js/script.js"></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
